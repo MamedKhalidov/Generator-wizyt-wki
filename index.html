@@ -8,7 +8,44 @@
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"
         integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
         crossorigin="anonymous"></script>
+<script>
+    $(function(){
+    $("#ImieiNazwisko").on("input", function(){
+        let imieinazwisko = $(this).val().trim();
+        if (imieinazwisko === "") {
+            $("#PodgladImieiNazwisko").text("Imie i nazwisko");
+        } else {
+            $("#PodgladImieiNazwisko").text(imieinazwisko);
+        }
+    })
 
+    $("#Stanowisko").on("input", function(){
+        let stanowisko = $(this).val().trim();
+        if (stanowisko === "") {
+            $("#PodgladStanowisko").text("Stanowisko");
+        } else {
+            $("#PodgladStanowisko").text(stanowisko);
+        }
+    })
+    $("#Telefon").on("input", function(){
+        let telefon = $(this).val().trim();
+        if (telefon === "") {
+            $("#PodgladTelefon").text("Telefon");
+        } else {
+            $("#PodgladTelefon").text(telefon);
+        }
+    })
+
+    $("#Email").on("input", function(){
+        let email = $(this).val().trim();
+        if (email === "") {
+            $("#PodgladEmail").text("Email");
+        } else {
+            $("#PodgladEmail").text(email);
+        }
+    })
+});
+</script>
         
 </head>
 <body>
