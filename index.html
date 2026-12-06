@@ -44,6 +44,14 @@
             $("#PodgladEmail").text(email);
         }
     })
+
+    $("#tlo").change(function(){
+        $("#Wizytowka").css("background-color", $(this).val());
+    })
+
+    $("#czcionka").change(function(){
+        $("#wizytowka").css("font-size", $(this).val())
+    })
 });
 </script>
         
