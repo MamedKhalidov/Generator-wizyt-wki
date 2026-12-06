@@ -68,6 +68,22 @@
             $("#Wizytowka").css("color", "#000000")
         }
     })
+
+    $("#formularz").submit(function(event){
+        event.preventDefault();
+
+        let imieinazwisko = $("#ImieiNazwisko").val().trim();
+        let stanowisko = $("#Stanowisko").val().trim();
+        let telefon = $("#Telefon").val().trim();
+
+        if(imieinazwisko === "" || stanowisko === ""){
+            $("#komunikat").text("Wypelnij imie, nazwisko i stanowisko")
+        } else if (isNaN(telefon)) {
+            $("#komunikat").text("Telefon ma zawierac tylko liczby");
+        } else {
+            $("#komunikat").text("Wizytówka gotowa!")
+        }
+    })
 });
 
 </script>
@@ -106,7 +122,7 @@
         <input type="checkbox" id="E-mail">Pokaż E-mail
         <input type="checkbox" id="Trybciemny">Tryb Ciemny
 
-        <button type="submit">Zatwierdz</button>
+        <button type="submit">Zatwierdź</button>
         <p id="komunikat"></p>
     </form>
 
