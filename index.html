@@ -50,9 +50,19 @@
     })
 
     $("#czcionka").change(function(){
-        $("#wizytowka").css("font-size", $(this).val())
+        $("#wizytowka").css("font-size", $(this).val());
+    })
+
+    $("#E-mail").change(function(){
+        if(this.checked){
+            $("PodgladEmail").show();
+        } else{
+            $("PodgladEmail").hide();
+        }
+
     })
 });
+
 </script>
         
 </head>
