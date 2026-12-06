@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -50,16 +50,23 @@
     })
 
     $("#czcionka").change(function(){
-        $("#wizytowka").css("font-size", $(this).val());
+        $("#Wizytowka").css("font-size", $(this).val());
     })
 
     $("#E-mail").change(function(){
         if(this.checked){
-            $("PodgladEmail").show();
+            $("#PodgladEmail").show();
         } else{
-            $("PodgladEmail").hide();
+            $("#PodgladEmail").hide();
         }
+    })
 
+    $("#Trybciemny").change(function(){
+        if(this.checked){
+            $("#Wizytowka").css("color", "#ffffff")
+        } else {
+            $("#Wizytowka").css("color", "#000000")
+        }
     })
 });
 
