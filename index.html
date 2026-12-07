@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>generator wizytowki</title>
+    <title>Generator Wizytówki 3.5</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://code.jquery.com/jquery-4.0.0.min.js"
         integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
         crossorigin="anonymous"></script>
 <script>
-    $(function(){
+    $(function(){//Zmienia dane na wizytowce podczas wpisywania   
+// gdy jakies pole jest puste pokazuje napis zastepczy
     $("#ImieiNazwisko").on("input", function(){
         let imieinazwisko = $(this).val().trim();
         if (imieinazwisko === "") {
@@ -44,15 +45,15 @@
             $("#PodgladEmail").text(email);
         }
     })
-
+// Zmienia kolor tla
     $("#tlo").change(function(){
         $("#Wizytowka").css("background-color", $(this).val());
     })
-
+// Zmienia wielkosc tekstu na wizytowce
     $("#czcionka").change(function(){
         $("#Wizytowka").css("font-size", $(this).val());
     })
-
+// Pokazuje albo ukrywa email
     $("#E-mail").change(function(){
         if(this.checked){
             $("#PodgladEmail").show();
@@ -60,7 +61,7 @@
             $("#PodgladEmail").hide();
         }
     })
-
+// Zmienia kolor tekstu na bialy albo czarny
     $("#Trybciemny").change(function(){
         if(this.checked){
             $("#Wizytowka").css("color", "#ffffff")
@@ -68,7 +69,7 @@
             $("#Wizytowka").css("color", "#000000")
         }
     })
-
+//to po kliknieciu sprawdza wpisane dane i pokazuje komunikaty
     $("#formularz").submit(function(event){
         event.preventDefault();
 
@@ -91,8 +92,8 @@
 </head>
 <body>
     <form id="formularz">
-        <h1>Wizytowka</h1>
-        <p>Imie i Nazwisko</p>
+        <h1>Wizytówka</h1>
+        <p>Imię i Nazwisko</p>
         <input type="text" id="ImieiNazwisko">
 
         <p>Stanowisko</p>
@@ -126,7 +127,7 @@
         <p id="komunikat"></p>
     </form>
 
-    <h1>Podglad wizytowki</h1>
+    <h1>Podgląd wizytówki</h1>
     <div id="Wizytowka">
         <p id="PodgladImieiNazwisko">Imie i Nazwisko</p>
         <p id="PodgladStanowisko">Stanowisko</p>
